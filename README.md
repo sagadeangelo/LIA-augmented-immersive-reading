@@ -1,14 +1,15 @@
-# 🌌 LIA — Lectura Inmersiva Aumentada
-### Inteligencia Artificial · Literatura Inmersiva · Narrativa Cinematográfica · Tecnología Creativa
+# 🌌 LIA — Augmented Immersive Reading
+
+### Artificial Intelligence · Immersive Literature · Cinematic Storytelling · Creative Technology
 
 <p align="center">
-  <img src="https://img.shields.io/badge/INTELIGENCIA_ARTIFICIAL-00D9FF?style=for-the-badge&labelColor=10162B" />
-  <img src="https://img.shields.io/badge/LECTURA_INMERSIVA-8B5CF6?style=for-the-badge&labelColor=10162B" />
-  <img src="https://img.shields.io/badge/EDITORIAL_DIGITAL-FF8A3D?style=for-the-badge&labelColor=10162B" />
+  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-00D9FF?style=for-the-badge&labelColor=10162B" />
+  <img src="https://img.shields.io/badge/IMMERSIVE_READING-8B5CF6?style=for-the-badge&labelColor=10162B" />
+  <img src="https://img.shields.io/badge/DIGITAL_PUBLISHING-FF8A3D?style=for-the-badge&labelColor=10162B" />
 </p>
 
 <p align="center">
-  <strong>Transformando la manera en que la humanidad crea, lee y experimenta historias.</strong>
+  <strong>Transforming the way humanity creates, reads, and experiences stories.</strong>
 </p>
 
 <p align="center">
@@ -19,311 +20,311 @@
 
 ---
 
-# ✨ Más allá de la lectura tradicional
+# ✨ Beyond Traditional Reading
 
-**LIA (Lectura Inmersiva Aumentada)** es un ecosistema tecnológico impulsado por inteligencia artificial, diseñado para transformar los libros en experiencias narrativas inteligentes, cinematográficas e interactivas.
+**LIA (Augmented Immersive Reading)** is an AI-powered technological ecosystem designed to transform books into intelligent, cinematic, and interactive narrative experiences.
 
-LIA no busca reemplazar la literatura tradicional. Busca expandir sus posibilidades.
+LIA does not seek to replace traditional literature. It aims to expand its possibilities.
 
-Imagina leer una novela mientras sus escenarios cobran vida visualmente, sus personajes conservan una identidad consistente, los sonidos ambientales acompañan los momentos importantes y la inteligencia artificial comprende el contexto de la historia.
+Imagine reading a novel while its settings come to life visually, its characters maintain a consistent identity, ambient sounds accompany significant moments, and artificial intelligence understands the context of the story.
 
-Esa es la experiencia que estamos construyendo.
+That is the experience we are building.
 
-**Una historia. Dos experiencias de lectura. Una nueva dimensión narrativa.**
-
----
-
-# 🚀 Nuestra visión
-
-Creemos que los libros están entrando en una nueva era tecnológica.
-
-LIA desarrolla un ecosistema donde cada historia puede evolucionar hacia una experiencia:
-
-- 🎬 Cinematográfica.
-- 🎨 Visualmente generada mediante IA.
-- 🎧 Narrada con inteligencia artificial.
-- 🧠 Consciente del contexto narrativo.
-- 📖 Interactiva.
-- 🌍 Multiplataforma.
-
-Nuestra visión a largo plazo es construir el sistema operativo de la próxima generación de libros digitales.
+**One story. Two reading experiences. A new narrative dimension.**
 
 ---
 
-# 🌐 El ecosistema LIA
+# 🚀 Our Vision
 
-Una plataforma interconectada donde los autores crean, los editores producen y los lectores experimentan historias.
+We believe books are entering a new technological era.
+
+LIA is developing an ecosystem where every story can evolve into an experience that is:
+
+- 🎬 Cinematic.
+- 🎨 Visually generated through AI.
+- 🎧 Narrated using artificial intelligence.
+- 🧠 Aware of narrative context.
+- 📖 Interactive.
+- 🌍 Cross-platform.
+
+Our long-term vision is to build the operating system for the next generation of digital books.
+
+---
+
+# 🌐 The LIA Ecosystem
+
+An interconnected platform where authors create, editors produce, and readers experience stories.
 
 ## 📖 LIA Reader
-**El motor de lectura inmersiva.**
+**The immersive reading engine.**
 
-Una nueva forma de experimentar la literatura mediante dos modalidades complementarias.
+A new way to experience literature through two complementary reading modes.
 
-### Modo convencional
-- Lectura libre de distracciones.
-- Tipografía y distribución optimizadas.
-- Acceso continuo al texto original.
-- Experiencia de lectura tradicional.
+### Conventional Mode
+- Distraction-free reading.
+- Optimized typography and layout.
+- Continuous access to the original text.
+- A traditional reading experience.
 
-### Modo inmersivo
-- Ilustraciones cinematográficas dinámicas.
-- Activación visual mediante eventos narrativos.
-- Sonidos ambientales y efectos sincronizados.
-- Transiciones entre escenas.
-- Interpretación inteligente del contexto de la historia.
+### Immersive Mode
+- Dynamic cinematic illustrations.
+- Visual activation triggered by narrative events.
+- Ambient sounds and synchronized sound effects.
+- Scene transitions.
+- Intelligent interpretation of story context.
 
-El texto original permanece como centro de la experiencia. Las imágenes y los sonidos enriquecen la narración sin interrumpir la lectura.
+The original text remains at the center of the experience. Images and sounds enrich the narrative without interrupting the reading process.
 
 ## ✍️ LIA Publish
-**El estudio editorial inteligente.**
+**The intelligent editorial studio.**
 
-Una plataforma diseñada para ayudar a los autores a transformar manuscritos en experiencias digitales publicables.
+A platform designed to help authors transform manuscripts into publishable digital experiences.
 
-- Organización de manuscritos.
-- Análisis editorial asistido por IA.
-- Estructuración de capítulos y narrativas.
-- Generación de portadas y metadatos.
-- Exportación EPUB.
-- Exportación PDF.
-- Producción de libros en formato interactivo `.LIA`.
+- Manuscript organization.
+- AI-assisted editorial analysis.
+- Chapter and narrative structuring.
+- Cover and metadata generation.
+- EPUB export.
+- PDF export.
+- Production of interactive books in `.LIA` format.
 
 ## 🎨 LIA Styalo
-**El espacio creativo de inteligencia artificial.**
+**The creative space powered by artificial intelligence.**
 
-Un entorno visual para diseñar los universos que existen detrás de cada historia.
+A visual environment for designing the universes behind every story.
 
-- Creación y consistencia de personajes.
-- Generación de escenarios y ambientes.
-- Referencias visuales y arte conceptual.
-- Fichas de personajes.
-- Dirección artística cinematográfica.
-- Generación de imágenes inspiradas en la narrativa.
+- Character creation and consistency.
+- Environment and setting generation.
+- Visual references and concept art.
+- Character profiles.
+- Cinematic art direction.
+- Narrative-inspired image generation.
 
-## 🔮 Expansión futura del ecosistema
+## 🔮 Future Ecosystem Expansion
 
-LIA está concebido para crecer hacia nuevas áreas:
+LIA is designed to expand into new areas:
 
-- 🌍 Traducción mediante inteligencia artificial.
-- 🎙️ Audiolibros inteligentes.
-- 🤖 Compañeros narrativos de IA.
-- 🎓 Aprendizaje inmersivo.
-- 🎮 Narrativa interactiva.
-- 🛍️ Mercado de publicaciones digitales.
-- 💎 Economía para creadores.
-
----
-
-# 🧠 Inteligencia narrativa
-
-## 🎭 Detección inteligente de personajes
-
-Identifica protagonistas, personajes secundarios, entidades recurrentes y relaciones narrativas.
-
-El objetivo es preservar la identidad narrativa y la continuidad visual durante todo el libro.
-
-## 🎬 Inteligencia cinematográfica de escenas
-
-Analiza los pasajes narrativos para identificar acontecimientos significativos y convertirlos en oportunidades de representación visual.
-
-- Detección de escenas.
-- Anclas narrativas.
-- Identificación de personajes presentes.
-- Reconocimiento de escenarios.
-- Generación de instrucciones visuales contextualizadas.
-- Revisión editorial.
-
-## 🔊 Experiencias de audio inteligente
-
-Una arquitectura preparada para futuras experiencias de narración y sonido contextual.
-
-- Narración mediante voz artificial.
-- Sonido ambiental.
-- Efectos sonoros por escena.
-- Sincronización de audio.
-- Temporización narrativa.
-
-## 🌌 Motor de lectura inmersiva
-
-Integra literatura y tecnología audiovisual respetando la integridad del texto original.
-
-**El texto permanece visible. La historia adquiere otra dimensión.**
+- 🌍 AI-powered translation.
+- 🎙️ Intelligent audiobooks.
+- 🤖 AI narrative companions.
+- 🎓 Immersive learning.
+- 🎮 Interactive storytelling.
+- 🛍️ Digital publishing marketplace.
+- 💎 Creator economy.
 
 ---
 
-# 📦 El formato `.LIA`
+# 🧠 Narrative Intelligence
 
-**Un formato portátil para la literatura digital inmersiva.**
+## 🎭 Intelligent Character Detection
 
-El formato `.LIA` está diseñado para integrar la experiencia completa de un libro en un único archivo portátil.
+Identifies protagonists, supporting characters, recurring entities, and narrative relationships.
 
-Un paquete puede contener:
+The goal is to preserve narrative identity and visual continuity throughout the entire book.
 
-- Texto original y capítulos.
-- Estructura narrativa y metadatos.
-- Definiciones de personajes.
-- Descripciones de escenas y anclas narrativas.
-- Imágenes y recursos visuales.
-- Recursos de audio.
-- Información de eventos y transiciones.
-- Datos de integridad y validación.
+## 🎬 Cinematic Scene Intelligence
 
-El formato separa el contenido de su presentación, permitiendo que el mismo libro sea interpretado por aplicaciones compatibles con LIA Reader.
+Analyzes narrative passages to identify significant events and turn them into opportunities for visual representation.
 
-**Un libro debe viajar con su historia, sin depender del equipo que lo creó.**
+- Scene detection.
+- Narrative anchors.
+- Identification of characters present.
+- Setting recognition.
+- Generation of context-aware visual instructions.
+- Editorial review.
+
+## 🔊 Intelligent Audio Experiences
+
+An architecture designed to support future narration and context-aware sound experiences.
+
+- Artificial voice narration.
+- Ambient sound.
+- Scene-based sound effects.
+- Audio synchronization.
+- Narrative timing.
+
+## 🌌 Immersive Reading Engine
+
+Integrates literature and audiovisual technology while respecting the integrity of the original text.
+
+**The text remains visible. The story gains another dimension.**
 
 ---
 
-# 🏗️ Arquitectura del proceso narrativo mediante IA
+# 📦 The `.LIA` Format
+
+**A portable format for immersive digital literature.**
+
+The `.LIA` format is designed to integrate the complete experience of a book into a single portable file.
+
+A package can contain:
+
+- Original text and chapters.
+- Narrative structure and metadata.
+- Character definitions.
+- Scene descriptions and narrative anchors.
+- Images and visual assets.
+- Audio assets.
+- Event and transition information.
+- Integrity and validation data.
+
+The format separates content from presentation, allowing the same book to be interpreted by applications compatible with LIA Reader.
+
+**A book should travel with its story, without depending on the device that created it.**
+
+---
+
+# 🏗️ AI-Powered Narrative Processing Architecture
 
 ```text
-                  📚 LIBRO ORIGINAL
+                   📚 ORIGINAL BOOK
                         │
                         ▼
-               🧠 ANÁLISIS NARRATIVO
+                🧠 NARRATIVE ANALYSIS
                         │
                         ▼
-              🎭 DETECCIÓN DE PERSONAJES
+               🎭 CHARACTER DETECTION
                         │
                         ▼
-                🎬 EXTRACCIÓN DE ESCENAS
+                 🎬 SCENE EXTRACTION
                         │
                         ▼
-                🔗 ANCLAS NARRATIVAS
+                 🔗 NARRATIVE ANCHORS
                         │
                         ▼
-              ✨ GENERACIÓN DE PROMPTS
+               ✨ PROMPT GENERATION
                         │
                         ▼
-               🎨 GENERACIÓN VISUAL
+                🎨 VISUAL GENERATION
                         │
                         ▼
-                 🔊 PROCESAMIENTO DE AUDIO
+                  🔊 AUDIO PROCESSING
                         │
                         ▼
-                  📦 COMPILADOR LIA
+                   📦 LIA COMPILER
                         │
                         ▼
-                🌌 LIA READER INMERSIVO
+                 🌌 IMMERSIVE LIA READER
 ```
 
-La arquitectura separa la inteligencia editorial, la producción multimedia, el empaquetado del libro y su interpretación durante la lectura.
+The architecture separates editorial intelligence, multimedia production, book packaging, and interpretation during the reading experience.
 
 ---
 
-# ⚡ Tecnologías utilizadas
+# ⚡ Technologies
 
-### Inteligencia artificial
-- Modelos GPT.
+### Artificial Intelligence
+- GPT models.
 - Stable Diffusion.
 - SDXL.
 - ComfyUI.
-- Inferencia local de IA.
+- Local AI inference.
 - Coqui TTS.
 
-### Backend y servicios
+### Backend and Services
 - Python.
 - FastAPI.
-- API REST.
-- Arquitectura modular.
+- REST API.
+- Modular architecture.
 
-### Aplicaciones y frontend
+### Applications and Frontend
 - Flutter.
 - React.
 - Vite.
-- Aplicaciones web responsivas.
+- Responsive web applications.
 
-### Infraestructura
+### Infrastructure
 - GitHub.
 - Google Colab.
-- Procesamiento mediante GPU en la nube.
-- Infraestructura local de inteligencia artificial.
+- Cloud GPU processing.
+- Local artificial intelligence infrastructure.
 
 ---
 
-# 📊 Estado de desarrollo
+# 📊 Development Status
 
-| Módulo | Estado |
+| Module | Status |
 |---|---|
-| Arquitectura central | 🟢 Fundación |
-| Motor editorial de IA | 🟢 Fundación |
-| Detección de personajes | 🟢 Fundación |
-| Análisis de escenas | 🟢 Fundación |
-| Sitio web | 🟢 Disponible |
-| Especificación `.LIA` | 🟡 Validación |
-| LIA Reader móvil | 🟡 Desarrollo |
-| Motor inmersivo | 🟡 Desarrollo |
-| Narración mediante IA | 🔵 Planificado |
-| Plataforma editorial SaaS | 🔵 Planificado |
-| Mercado de creadores | 🔵 Planificado |
+| Core architecture | 🟢 Foundation |
+| AI editorial engine | 🟢 Foundation |
+| Character detection | 🟢 Foundation |
+| Scene analysis | 🟢 Foundation |
+| Website | 🟢 Available |
+| `.LIA` specification | 🟡 Validation |
+| Mobile LIA Reader | 🟡 Development |
+| Immersive engine | 🟡 Development |
+| AI-powered narration | 🔵 Planned |
+| SaaS editorial platform | 🔵 Planned |
+| Creator marketplace | 🔵 Planned |
 
-*Los indicadores describen la dirección y el estado de desarrollo; no implican que todas las funcionalidades estén listas para producción.*
-
----
-
-# 📚 Universo experimental y de investigación
-
-## La Saga de Ángelo
-
-LIA utiliza **La Saga de Ángelo** como su principal entorno de investigación y experimentación narrativa de larga duración.
-
-Este universo literario original permite probar:
-
-- Identidad persistente de personajes.
-- Continuidad narrativa entre capítulos.
-- Reconocimiento de escenas en historias extensas.
-- Consistencia visual.
-- Generación de escenarios cinematográficos mediante IA.
-- Lectura inmersiva contextualizada.
-
-El objetivo es desarrollar tecnología capaz de comprender no solamente párrafos aislados, sino también la evolución de una historia completa.
+*These indicators describe the project's direction and development status; they do not imply that all features are production-ready.*
 
 ---
 
-# 🎯 Nuestra misión
+# 📚 Experimental and Research Universe
 
-Empoderar a escritores, lectores y creadores mediante inteligencia artificial.
+## The Saga of Ángelo
 
-LIA busca democratizar la narrativa inmersiva y ofrecer herramientas accesibles que amplíen las posibilidades creativas de los autores sin sustituir la imaginación humana.
+LIA uses **The Saga of Ángelo** as its primary research and narrative experimentation environment for long-form storytelling.
 
-**La tecnología no debe ocupar el lugar de la historia. Debe ayudar a darle vida.**
+This original literary universe provides a testing ground for:
 
----
+- Persistent character identity.
+- Narrative continuity across chapters.
+- Scene recognition in long-form stories.
+- Visual consistency.
+- AI-powered cinematic environment generation.
+- Context-aware immersive reading.
 
-# 🤝 Colaboración y contribuciones
-
-LIA se encuentra actualmente en desarrollo privado y activo.
-
-Las futuras oportunidades de colaboración podrán incluir:
-
-- Ingeniería de inteligencia artificial.
-- Desarrollo Python y Backend.
-- Desarrollo Flutter y Frontend.
-- Sistemas de inteligencia narrativa.
-- Visión computacional.
-- Diseño UX/UI.
-- Tecnologías creativas.
+The goal is to develop technology capable of understanding not only isolated paragraphs, but also the evolution of an entire story.
 
 ---
 
-# 🔐 Propiedad intelectual
+# 🎯 Our Mission
 
-**LIA — Lectura Inmersiva Aumentada** es un proyecto original creado por **Miguel Tovar**.
+To empower writers, readers, and creators through artificial intelligence.
 
-Los conceptos, la arquitectura de software, los recursos visuales originales y la propiedad intelectual asociada pertenecen a sus respectivos titulares.
+LIA aims to democratize immersive storytelling and provide accessible tools that expand the creative possibilities available to authors without replacing human imagination.
 
-LIA se encuentra actualmente en desarrollo privado.
+**Technology should never take the place of the story. It should help bring it to life.**
+
+---
+
+# 🤝 Collaboration and Contributions
+
+LIA is currently under active development.
+
+Future collaboration opportunities may include:
+
+- Artificial intelligence engineering.
+- Python and backend development.
+- Flutter and frontend development.
+- Narrative intelligence systems.
+- Computer vision.
+- UX/UI design.
+- Creative technologies.
+
+---
+
+# 🔐 Intellectual Property
+
+**LIA — Augmented Immersive Reading** is an original project created by **Miguel Tovar**.
+
+The concepts, software architecture, original visual assets, and associated intellectual property belong to their respective owners.
+
+LIA is currently under private development.
 
 ---
 
 <p align="center">
 
-# 🌌 EL FUTURO DE LA NARRATIVA
+# 🌌 THE FUTURE OF STORYTELLING
 
-### Nace de una historia. Evoluciona con inteligencia. Cobra vida con LIA.
+### Born from a story. Evolving through intelligence. Brought to life with LIA.
 
-**No estamos construyendo solamente otra aplicación de lectura.**
+**We are not simply building another reading application.**
 
-**Estamos construyendo una nueva forma de experimentar las historias.**
+**We are building a new way to experience stories.**
 
 🌐 **https://lia-tech.com**
 
