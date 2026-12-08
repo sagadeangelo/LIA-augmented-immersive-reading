@@ -88,17 +88,21 @@ A platform designed to help authors transform manuscripts into publishable digit
 - PDF export.
 - Production of interactive books in `.LIA` format.
 
-## 🎨 LIA Styalo
-**The creative space powered by artificial intelligence.**
+## ✍️ LIA-Staylo
+**Intelligent literary proofreading and style review.**
 
-A visual environment for designing the universes behind every story.
+LIA-Staylo is a companion application within the LIA ecosystem, focused on reviewing manuscripts and novels. It combines linguistic analysis with contextual style suggestions while preserving the author's voice.
 
-- Character creation and consistency.
-- Environment and setting generation.
-- Visual references and concept art.
-- Character profiles.
-- Cinematic art direction.
-- Narrative-inspired image generation.
+- Grammar, spelling, and punctuation review.
+- Detection of style and textual consistency issues.
+- AI-assisted style suggestions based on context.
+- Automatic or selective manual corrections.
+- Project sessions saved in `.lia` files.
+- Visual review metrics and export to Word.
+
+LIA-Staylo is developed as a separate application and repository. It is not the visual creation tool for characters, environments, or concept art.
+
+**Dedicated repository:** [github.com/sagadeangelo/lia-staylo](https://github.com/sagadeangelo/lia-staylo)
 
 ## 🔮 Future Ecosystem Expansion
 
